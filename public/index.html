@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="kk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#143c36">
+  <meta name="description" content="Түркістандағы 9–11 сынып оқушыларына арналған кәсіппен танысу күнтізбесі.">
+  <meta name="referrer" content="no-referrer">
+  <title>Өріс · Кәсіп күні · Түркістан</title>
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/auth-ui.css">
+</head>
+<body>
+  <button type="button" id="skipLink" class="skip-link" data-action="skip">Негізгі бөлімге өту</button>
+  <header class="header">
+    <div class="frame head-inner">
+      <a class="brand" href="#catalog" aria-label="Өріс"><span class="brandmark" aria-hidden="true"><i></i><i></i><i></i></span><span>Өріс<span class="brand-dot">.</span></span></a>
+      <nav id="nav" aria-label="Мәзір"></nav>
+      <div class="lang" id="languages" role="group" aria-label="Тіл / Язык"><button type="button" data-lang="kk" lang="kk" aria-label="Қазақ тілі" aria-pressed="true">ҚАЗ</button><button type="button" data-lang="ru" lang="ru" aria-label="Русский язык" aria-pressed="false">РУС</button></div>
+    </div>
+  </header>
+  <div class="frame" id="notice" role="status" aria-live="polite"></div>
+  <main class="frame" id="main" tabindex="-1"></main>
+  <footer class="frame"><b>Өріс<span class="brand-dot">.</span></b><span>Youthera Hackathon · 2026</span><a id="safetyLink" href="#safety"></a></footer>
+  <dialog id="dialog" aria-labelledby="dialogTitle"><div id="sheet"></div></dialog>
+  <noscript>JavaScript қосыңыз / Включите JavaScript.</noscript>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

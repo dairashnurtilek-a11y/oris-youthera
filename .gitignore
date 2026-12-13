@@ -1,0 +1,12 @@
+.local/
+.env
+.env.*
+*.sqlite*
+*.db
+*.db-*
+*.log
+node_modules/
+dist/
+private/
+private*.json
+.DS_Store
