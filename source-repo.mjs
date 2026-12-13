@@ -11,7 +11,7 @@ export function buildSourceAssets() {
   const sourceFiles = ['README.md','package.json','Start-Youthera.cmd','Create-Invite.cmd','.gitignore',
     'api.mjs','api.test.mjs','auth.mjs','auth-schema.mjs','auth.test.mjs','google-auth.mjs',
     'google-auth.test.mjs','account-bookings.test.mjs','build.mjs','catalog.mjs','local-db.mjs','manage.mjs',
-    'server.mjs','source-repo.mjs','hosted-db.mjs','hosted-schema.sql','vercel.json','api','public','drizzle','docs'];
+      'server.mjs','source-repo.mjs','hosted-db.mjs','hosted-schema.sql','hosted-invite.mjs','vercel.json','api','public','drizzle','docs'];
   const git = args => execFileSync('git',args,{cwd:work,stdio:'pipe'});
   const add = (url, bytes, type='application/octet-stream') => {
     assets[url] = [type,Buffer.from(bytes).toString('base64')];
